@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light;
+  font-family:
+    "Inter",
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #2f3b61;
+  background-color: #f4f7ff;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --priority-high: #f86a6a;
+  --priority-medium: #f6c344;
+  --priority-low: #4ecb71;
+  --accent-primary: #5b8def;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f7ff;
+}
+
+button {
+  font: inherit;
+}
+
+input {
+  font: inherit;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    color: #e6ecff;
+    background-color: #111525;
+  }
+
+  body {
+    background: radial-gradient(circle at top, #182036, #0e1220);
+  }
+}
